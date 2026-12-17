@@ -12,7 +12,7 @@ Ouvrez [index.html](./index.html) dans un navigateur. La page fonctionne hors li
 
 ## Périmètre et hypothèses
 
-Le simulateur couvre les familles sources D/DS v1, Dv2, DSv2, Av2/Amv2, F/Fs/Fsv2 et B v1, ainsi que 30 tailles standard Dv3, Dsv3, Ev3 et Esv3. Les variantes isolées ou à vCPU restreints et les autres séries v3 spécialisées sont hors périmètre. Il compare des tailles D/E v5 avec au moins autant de vCPU et de mémoire que la source, ainsi que des tailles B v2 pour les sources B v1 sous Linux. Parmi les candidates dont le tarif figure dans le relevé, il recommande la moins chère après hausse.
+Le simulateur couvre les familles sources D/DS v1, Dv2, DSv2, Av2/Amv2, F/Fs/Fsv2 et B v1, ainsi que les tailles v3 standard (Dv3, Dsv3, Ev3 et Esv3). Les variantes isolées ou à vCPU restreints et les autres séries v3 spécialisées sont hors périmètre. Il compare des tailles D/E v5 avec au moins autant de vCPU et de mémoire que la source, ainsi que des tailles B v2 pour les sources B v1 sous Linux. Parmi les candidates dont le tarif figure dans le relevé, il recommande la moins chère après hausse.
 
 - **Tarifs** : prix publics en euros au paiement à l'usage, relevés via l'[API Azure Retail Prices](https://learn.microsoft.com/fr-fr/rest/api/cost-management/retail-prices/azure-retail-prices) le 17 décembre 2026 pour les v3 et le 4 décembre 2026 pour les autres tailles. Aucun tarif v3 n'a été relevé en Belgium Central. Les prix ne sont pas actualisés en direct et n'incluent ni remises contractuelles, ni réservations, ni Savings Plans.
 - **Licences** : les tarifs affichés couvrent uniquement le calcul. Pour Windows, ils supposent l'usage d'Azure Hybrid Benefit et n'incluent pas la licence Windows.
